@@ -1,0 +1,9 @@
+﻿body {
+    background-color: #f0f0f0;
+}
+
+.invitation-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
